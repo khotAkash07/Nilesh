@@ -137,8 +137,7 @@ function App() {
                             />
                         </div>
 
-                        <h1 className="text-4xl md:text-5xl font-['Great_Vibes'] font-bold text-rose-600 mb-4 drop-shadow-sm">Will you marry me?</h1>
-                        <p className="text-rose-800 mb-8 font-medium text-base md:text-lg opacity-90">Be my partner in crime forever? 🥺👉👈</p>
+                        <h1 className="text-4xl md:text-5xl font-['Great_Vibes'] font-bold text-rose-600 mb-4 drop-shadow-sm">Will you be my valentine...!🥺👉👈</h1>
 
                         <div className="flex flex-col md:flex-row justify-center items-center gap-4 relative w-full min-h-[5rem]">
 
@@ -187,10 +186,13 @@ function App() {
                             💖
                         </motion.div>
 
-                        <h1 className="text-6xl md:text-8xl font-bold drop-shadow-lg mb-6 text-rose-500">YAYYY!</h1>
+                        <h1 className="text-6xl md:text-8xl font-bold drop-shadow-lg mb-6 text-rose-500">YAYYY...!</h1>
                         <p className="text-2xl md:text-4xl font-medium drop-shadow-md leading-relaxed text-rose-700">
-                            I knew you also wanted to marry me! <br />
-                            (You actually didn't have a choice 😉)
+                            Loving you feels natural, like it was always meant to be.<br/>
+                            In a world full of moments, you are my favorite one.<br/>
+                            With you, love isn’t just a feeling—it’s home.<br/>
+                            Every day I choose you, and I’d choose you again in every lifetime.<br/>
+                            You walked into my life and quietly became everything.<br/>
                         </p>
                     </motion.div>
                 )}
